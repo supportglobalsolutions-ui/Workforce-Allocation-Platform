@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 const COOKIE_NAME = 'gs-session';
-const ONE_DAY = 60 * 60 * 24;
+const THREE_HOURS = 3 * 60 * 60;
 
 export async function POST(req: NextRequest) {
   const body = (await req.json()) as { token?: string };
@@ -17,7 +17,7 @@ export async function POST(req: NextRequest) {
     secure: process.env.NODE_ENV === 'production',
     sameSite: 'lax',
     path: '/',
-    maxAge: ONE_DAY,
+    maxAge: THREE_HOURS,
   });
   return res;
 }

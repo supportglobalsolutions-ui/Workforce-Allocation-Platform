@@ -43,7 +43,7 @@ export default function LoginCard({ onSuccess, className = '' }: LoginCardProps)
 
   useEffect(() => {
     if (new URLSearchParams(window.location.search).get('reason') === 'inactive') {
-      setError('Your session expired after 15 minutes without activity. Please sign in again.');
+      setError('Your session expired after 3 hours without activity. Please sign in again.');
     }
   }, []);
 

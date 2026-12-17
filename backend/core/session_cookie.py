@@ -9,7 +9,7 @@ import time
 from core.config import settings
 
 VALID_ROLES = frozenset({"user", "partner", "admin", "executive", "super_admin"})
-DEFAULT_TTL_SECONDS = 86_400
+DEFAULT_TTL_SECONDS = 3 * 60 * 60
 
 
 def _secret() -> bytes:
