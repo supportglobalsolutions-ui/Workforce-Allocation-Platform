@@ -1,4 +1,4 @@
-export const IDLE_TIMEOUT_MS = 15 * 60_000;
+export const IDLE_TIMEOUT_MS = 3 * 60 * 60_000;
 export const IDLE_WARNING_MS = 2 * 60_000;
 export const activityKey = (uid: string) => `gs-auth-activity:${uid}`;
 
